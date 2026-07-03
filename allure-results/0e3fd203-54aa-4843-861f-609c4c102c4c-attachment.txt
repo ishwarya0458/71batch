@@ -1,0 +1,4 @@
+application opened
+login completed
+emp added successfully
+logout completed
